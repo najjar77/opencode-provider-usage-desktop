@@ -4,6 +4,14 @@ A GUI-only plugin for **OpenCode Desktop on macOS**. The bar at the bottom of th
 
 In a session, click **Abo-Verbrauch** in the bar or run `/provider-usage` to see the usage bars and reset times. The interface is currently in German.
 
+## Screenshots
+
+These previews show the plugin rendered with sample data in a demo window. They do not contain live account or session data.
+
+| Claude selected | ChatGPT selected |
+| --- | --- |
+| [![Claude usage bar and reset times](docs/screenshots/claude.png)](docs/screenshots/claude.png) | [![ChatGPT usage bar and reset times](docs/screenshots/chatgpt.png)](docs/screenshots/chatgpt.png) |
+
 ## Installation
 
 Built for OpenCode Desktop 2.4.2 using the experimental GUI plugin API. Building from source requires Git and Node.js 22.18 or newer with npm.
