@@ -12,6 +12,18 @@ These previews show the plugin rendered with sample data in a demo window. They 
 | --- | --- |
 | [![Claude usage bar and reset times](docs/screenshots/claude.png)](docs/screenshots/claude.png) | [![ChatGPT usage bar and reset times](docs/screenshots/chatgpt.png)](docs/screenshots/chatgpt.png) |
 
+### Bottom usage bar
+
+The bar stays visible at the bottom of the window and shows only the selected provider. These close-ups use the same sample data as the full previews above.
+
+**Claude**
+
+![Bottom bar showing Claude usage: 31% in the 5-hour window and 64% for the week](docs/screenshots/claude-bottom-bar.png)
+
+**ChatGPT**
+
+![Bottom bar showing ChatGPT usage: 43% in the 5-hour window and 78% for the week](docs/screenshots/chatgpt-bottom-bar.png)
+
 ## Installation
 
 Built for OpenCode Desktop 2.4.2 using the experimental GUI plugin API. Building from source requires Git and Node.js 22.18 or newer with npm.
